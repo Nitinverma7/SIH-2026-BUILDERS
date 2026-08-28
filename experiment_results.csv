@@ -1,0 +1,4 @@
+scenario,fixed_waiting,adaptive_waiting,fixed_queue,adaptive_queue,fixed_throughput,adaptive_throughput
+Balanced,90.48,12.05,48.24,4.12,408,408
+NS_Heavy,118.12,42.01,46.9,25.6,316,404
+EW_Heavy,110.15,48.0,45.91,28.96,324,404

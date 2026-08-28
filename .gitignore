@@ -1,0 +1,47 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python generated files
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.temp
+
+# SUMO temporary/generated files
+*.netstate.xml
+*.rou.alt.xml
+*.tmp.xml
+
+# Python test/cache
+.pytest_cache/
+
+# Local model/checkpoint files
+# Uncomment if you decide not to upload trained models
+# *.zip
